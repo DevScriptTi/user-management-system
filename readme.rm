@@ -1,0 +1,21 @@
+#  User Management System
+
+##  Description
+This project is a CRUD application built using Python, Streamlit, and MongoDB.
+
+##  Features
+- Add User
+- Display Users
+- Update User
+- Delete User
+
+## 🛠 Technologies
+- Python
+- Streamlit
+- MongoDB
+- PyMongo
+
+##  Run the project
+```bash
+pip install -r requirements.txt
+python -m streamlit run app.py
